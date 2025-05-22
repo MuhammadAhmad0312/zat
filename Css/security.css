@@ -1,0 +1,21 @@
+.hero-security {
+  background: url('/Media/securityHeroSection1.jpg') center/cover no-repeat;
+  height: 60vh;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+}
+.hero-security::after {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.6);
+}
+.hero-security h1 {
+  position: relative;
+  z-index: 2;
+}
